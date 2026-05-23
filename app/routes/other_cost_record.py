@@ -10,7 +10,7 @@ from app.models.other_cost_record.other_cost_record_response import OtherCostRec
 from app.services.other_cost_record_service import OtherCostRecordService
 
 router = APIRouter(
-    prefix="/api/drive-record/other-cost-records",
+    prefix="/api/drivehistory/other-cost-records",
     tags=["Other Cost Record"]
 )
 

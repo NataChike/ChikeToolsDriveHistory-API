@@ -6,9 +6,10 @@ from fastapi import Query
 
 from app.dependencies.auth import get_current_user_id
 from app.models.oil_cost_record.oil_cost_record_response import OilCostRecordResponse
+from app.services.oil_cost_recoed_service import OilCostRecordService
 
 router = APIRouter(
-    prefix="/api/drive-record/oil-cost-records",
+    prefix="/api/drivehistory/oil-cost-records",
     tags=["Oil Cost Record"]
 )
 
@@ -27,7 +28,7 @@ def list_fuel_cost_record(
     )
 ):
     return(OilCostRecordService.
-        find_fuel_cost_record(
+        find_oil_cost_record(
             from_,
             to,
             user_id

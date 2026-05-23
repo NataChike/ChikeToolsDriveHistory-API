@@ -10,7 +10,7 @@ from app.models.fuel_cost_record.fuel_cost_record_response import FuelCostRecord
 from app.services.fuel_cost_record_service import FuelCostRecordService
 
 router = APIRouter(
-    prefix="/api/drive-record/fuel-cost-records",
+    prefix="/api/drivehistory/fuel-cost-records",
     tags=["Fuel Cost Record"]
 )
 

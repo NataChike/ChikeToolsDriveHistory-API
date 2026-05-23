@@ -10,7 +10,7 @@ from app.models.place_record.place_record_response import PlaceRecordResponse
 from app.services.place_record_service import PlaceRecordService
 
 router = APIRouter(
-    prefix="/api/drive-record/place-records",
+    prefix="/api/drivehistory/place-records",
     tags=["Place Record"]
 )
 

@@ -10,7 +10,7 @@ from dependencies.auth import (
 )
 
 router = APIRouter(
-    prefix="/api/drive-record/movement-records",
+    prefix="/api/drivehistory/movement-records",
     tags=["Movement Record"]
 )
 
