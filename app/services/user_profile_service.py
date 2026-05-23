@@ -2,10 +2,9 @@ import requests
 
 from fastapi import HTTPException
 
-from config.settings import (
-    SUPABASE_URL,
-    SUPABASE_SERVICE_ROLE_KEY
-)
+from app.config.settings import SUPABASE_SERVICE_ROLE_KEY, SUPABASE_URL
+
+
 
 class UserProfileService:
 
