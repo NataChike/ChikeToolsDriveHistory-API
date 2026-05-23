@@ -14,7 +14,7 @@ from services.user_profile_service import (
 )
 
 router = APIRouter(
-    prefix="/api/drivehistory/user-profile",
+    prefix="/user-profile",
     tags=["User Profile"]
 )
 
