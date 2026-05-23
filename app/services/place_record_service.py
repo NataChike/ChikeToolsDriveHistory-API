@@ -1,6 +1,6 @@
 import uuid
 
-from app.models.place_record.create_place_record_request import CreatePlaceRecordRequest, CreateplaceRecordRequest
+from app.models.place_record.create_place_record_request import CreatePlaceRecordRequest, CreatePlaceRecordRequest
 from app.repositories.place_record_repository import PlaceRecordRepository
 
 
