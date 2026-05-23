@@ -2,10 +2,11 @@ from fastapi import APIRouter
 from fastapi import Depends
 from fastapi import Query
 from typing import List
+
 from app.models.movement_record.create_movement_record_request import CreateMovementRecordRequest
 from app.models.movement_record.movement_record_response import MovementRecordResponse
 from app.services.movement_record_service import MovementRecordService
-from dependencies.auth import (
+from app.dependencies.auth import (
     get_current_user_id
 )
 
