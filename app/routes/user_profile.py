@@ -2,10 +2,9 @@ from fastapi import APIRouter
 from fastapi import Depends
 
 from app.dependencies.auth import get_current_user_id
-from models.user_profile.user_profile_response import (
-    UserProfileResponse
-)
 
+
+from app.models.user_profile.user_profile_response import UserProfileResponse
 from services.user_profile_service import (
     UserProfileService
 )
