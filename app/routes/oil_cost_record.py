@@ -5,6 +5,7 @@ from fastapi import Depends
 from fastapi import Query
 
 from app.dependencies.auth import get_current_user_id
+from app.models.oil_cost_record.create_oil_cost_record_request import CreateOilCostRecordRequest
 from app.models.oil_cost_record.oil_cost_record_response import OilCostRecordResponse
 from app.services.oil_cost_recoed_service import OilCostRecordService
 
