@@ -18,10 +18,10 @@ class PlaceRecordService:
             PlaceRecordRepository
             .find_by_user_id(from_, to, user_id)
         )
-
+        records = response.json()
         return [
             PlaceRecordResponse.model_validate(record)
-            for record in response.data
+            for record in records
         ]
 
     @staticmethod
