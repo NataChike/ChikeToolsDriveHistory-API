@@ -40,9 +40,9 @@ class PlaceRecordRepository:
             f"{SUPABASE_URL}"
             f"/rest/v1/place_records"
             f"?user_id=eq.{user_id}"
-            f"&place_date=gte.{from_}"
-            f"&place_date=lte.{to}"
-            f"&order=place_date.asc"
+            f"&date=gte.{from_}"
+            f"&date=lte.{to}"
+            f"&order=date.asc"
         )
 
         headers = {
@@ -71,9 +71,9 @@ class PlaceRecordRepository:
             f"/rest/v1/place_records"
             f"?user_id=eq.{user_id}"
             f"?prefecture=eq.{prefecture}"
-            f"&place_date=gte.{from_}"
-            f"&place_date=lte.{to}"
-            f"&order=place_date.asc"
+            f"&date=gte.{from_}"
+            f"&date=lte.{to}"
+            f"&order=date.asc"
         )
 
         headers = {
