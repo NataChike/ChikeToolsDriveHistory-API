@@ -3,7 +3,9 @@ import uuid
 from app.models.place_record.create_place_record_request import CreatePlaceRecordRequest, CreatePlaceRecordRequest
 from app.models.place_record.place_record_response import PlaceRecordResponse
 from app.repositories.place_record_repository import PlaceRecordRepository
+import logging
 
+logger = logging.getLogger(__name__)
 
 class PlaceRecordService:
 
@@ -18,7 +20,8 @@ class PlaceRecordService:
             PlaceRecordRepository
             .find_by_user_id(from_, to, user_id)
         )
-        print(response.json())
+        json_data = response.json()
+        logger.info(json_data)
         json_data = response.json()
         records = json_data["data"]
         return [
