@@ -20,13 +20,12 @@ class PlaceRecordService:
             PlaceRecordRepository
             .find_by_user_id(from_, to, user_id)
         )
+
         json_data = response.json()
-        logger.info(json_data)
-        json_data = response.json()
-        records = json_data["data"]
+
         return [
             PlaceRecordResponse.model_validate(record)
-            for record in records
+            for record in json_data
         ]
 
     @staticmethod
