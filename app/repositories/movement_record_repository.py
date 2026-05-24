@@ -40,9 +40,9 @@ class MovementRecordRepository:
             f"{SUPABASE_URL}"
             f"/rest/v1/movement_records"
             f"?user_id=eq.{user_id}"
-            f"&movement_date=gte.{from_}"
-            f"&movement_date=lte.{to}"
-            f"&order=movement_date.asc"
+            f"&year_month=gte.{from_}"
+            f"&year_month=lte.{to}"
+            f"&order=year_month.asc"
         )
 
         headers = {
