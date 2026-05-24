@@ -1,6 +1,7 @@
 import uuid
 
 from app.models.place_record.create_place_record_request import CreatePlaceRecordRequest, CreatePlaceRecordRequest
+from app.models.place_record.place_record_response import PlaceRecordResponse
 from app.repositories.place_record_repository import PlaceRecordRepository
 
 
@@ -18,7 +19,10 @@ class PlaceRecordService:
             .find_by_user_id(from_, to, user_id)
         )
 
-        return response.json()
+        return [
+            PlaceRecordResponse.model_validate(record)
+            for record in response.data
+        ]
 
     @staticmethod
     def find_place_record_by_prefecture(
