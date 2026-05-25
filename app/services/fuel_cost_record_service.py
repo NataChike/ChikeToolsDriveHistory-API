@@ -28,8 +28,8 @@ class FuelCostRecordService:
         body = {
             "id":
                 str(uuid.uuid4()),
-            "ammount":
-                request.ammount,
+            "amount":
+                request.amount,
             "fee":
                 request.fee,
             "date":
