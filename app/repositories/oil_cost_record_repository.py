@@ -41,9 +41,9 @@ class OilCostRecordRepository:
             f"{SUPABASE_URL}"
             f"/rest/v1/oil_cost_records"
             f"?user_id=eq.{user_id}"
-            f"&movement_date=gte.{from_}"
-            f"&movement_date=lte.{to}"
-            f"&order=movement_date.asc"
+            f"&date=gte.{from_}"
+            f"&date=lte.{to}"
+            f"&order=date.asc"
         )
 
         headers = {
