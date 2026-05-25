@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 
 class CreateFuelCostRecordRequest(BaseModel):
-    ammount: float
+    amount: float
     fee: int
     date: str
