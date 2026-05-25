@@ -31,7 +31,7 @@ class FuelCostRecordRepository:
             headers=headers,
             json=body
         )
-
+        print(body, flush=True)
         print(response.status_code, flush=True)
         print(response.text, flush=True)
 
