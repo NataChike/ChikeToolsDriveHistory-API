@@ -26,11 +26,16 @@ class FuelCostRecordRepository:
             "Prefer":
                 "return=representation"
         }
-        return requests.post(
+        response = requests.post(
             url,
             headers=headers,
             json=body
         )
+
+        print(response.status_code)
+        print(response.text)
+
+        return response
 
     @staticmethod
     def find_by_user_id(
