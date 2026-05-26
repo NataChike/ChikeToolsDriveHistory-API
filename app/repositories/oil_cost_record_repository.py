@@ -42,7 +42,7 @@ class OilCostRecordRepository:
             f"/rest/v1/oil_cost_records"
             f"?user_id=eq.{user_id}"
             f"&date=gte.{from_}"
-            f"&date=lte.{to}"
+            f"&date=lt.{to}"
             f"&order=date.asc"
         )
 
