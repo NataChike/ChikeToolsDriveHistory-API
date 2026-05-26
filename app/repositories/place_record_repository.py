@@ -1,5 +1,4 @@
 import requests
-
 from app.config.settings import SUPABASE_SERVICE_ROLE_KEY, SUPABASE_URL
 
 class PlaceRecordRepository:

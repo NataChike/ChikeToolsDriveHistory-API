@@ -1,9 +1,9 @@
-import uuid
-
 from app.models.place_record.create_place_record_request import CreatePlaceRecordRequest, CreatePlaceRecordRequest
 from app.models.place_record.place_record_response import PlaceRecordResponse
 from app.repositories.place_record_repository import PlaceRecordRepository
 import logging
+
+from app.utils.date_util import get_next_month
 
 logger = logging.getLogger(__name__)
 
@@ -15,7 +15,7 @@ class PlaceRecordService:
         to: str,
         user_id: str
     ):
-
+        to = get_next_month(to)
         response = (
             PlaceRecordRepository
             .find_by_user_id(from_, to, user_id)
@@ -35,7 +35,7 @@ class PlaceRecordService:
             prefecture,
             user_id
         ):
-
+        to = get_next_month(to)
         response = (
             PlaceRecordRepository
             .find_by_user_id_and_by_prefectre(from_, to, prefecture, user_id)

@@ -1,5 +1,3 @@
-import uuid
-
 from app.models.movement_record.create_movement_record_request import CreateMovementRecordRequest
 from app.repositories.movement_record_repository import (
     MovementRecordRepository

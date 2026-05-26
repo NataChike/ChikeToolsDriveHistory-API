@@ -1,5 +1,4 @@
-import uuid
-
+from app.utils.date_util import get_next_month
 from app.models.fuel_cost_record.create_fuel_cost_record_request import CreateFuelCostRecordRequest
 from app.repositories.fuel_cost_record_repository import FuelCostRecordRepository
 
@@ -12,6 +11,7 @@ class FuelCostRecordService:
         to: str,
         user_id: str
     ):
+        to = get_next_month(to)
         response = (
             FuelCostRecordRepository
             .find_by_user_id(from_, to, user_id)
