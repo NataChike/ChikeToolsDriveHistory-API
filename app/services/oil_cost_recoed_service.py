@@ -26,8 +26,6 @@ class OilCostRecordService:
     ):
         
         body = {
-            "id":
-                str(uuid.uuid4()),
             "fee":
                 request.fee,
             "date":

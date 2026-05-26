@@ -50,8 +50,6 @@ class PlaceRecordService:
     ):
         
         body = {
-            "id":
-                str(uuid.uuid4()),
             "placename":
                 request.placename,
             "address":

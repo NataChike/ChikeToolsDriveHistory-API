@@ -27,8 +27,6 @@ class OtherCostRecordService:
     ):
         
         body = {
-            "id":
-                str(uuid.uuid4()),
             "costname":
                 request.costname,
             "cost":

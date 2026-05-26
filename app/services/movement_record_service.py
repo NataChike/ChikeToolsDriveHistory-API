@@ -28,8 +28,6 @@ class MovementRecordService:
     ):
         
         body = {
-            "id":
-                str(uuid.uuid4()),
             "mileage":
                 request.mileage,
             "afe":
