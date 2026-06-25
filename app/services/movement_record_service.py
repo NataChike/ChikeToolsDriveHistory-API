@@ -31,7 +31,7 @@ class MovementRecordService:
             "afe":
                 request.afe,
             "year_month":
-                request.year_month,
+                request.year_month+"-01",
             "user_id":
                 user_id
         }
