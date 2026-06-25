@@ -38,7 +38,7 @@ class PlaceRecordService:
         to = get_next_month(to)
         response = (
             PlaceRecordRepository
-            .find_by_user_id_and_by_prefectre(from_, to, prefecture, user_id)
+            .find_by_user_id_and_by_prefecture(from_, to, prefecture, user_id)
         )
 
         return response.json()

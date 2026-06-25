@@ -58,7 +58,7 @@ class PlaceRecordRepository:
         )
 
     @staticmethod
-    def find_by_user_id_and_by_prefectre(
+    def find_by_user_id_and_by_prefecture(
         from_: str,
         to: str,
         prefecture: str,
